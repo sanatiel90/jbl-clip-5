@@ -6,3 +6,10 @@ data_hora_utc,loja,cor,preco_brl,condicao,vendedor,disponibilidade,link,observac
 2026-12-20 21:10,Mercado Livre,Preta,345.00,12x de 33.75,,nao verificada,https://lista.mercadolivre.com.br/jbl-clip-5,preco do resumo da busca (pagina de listagem); site bloqueado na rede da sessao
 2026-12-20 21:10,Magazine Luiza,Camuflada,377.10,Pix,,nao verificada,https://www.magazineluiza.com.br/caixa-de-som-bluetooth-portatil-jbl-clip-5-camuflada/p/hc99kbahbc/ea/cxsm/,preco do resumo da busca; site bloqueado na rede da sessao
 2026-12-20 21:10,Shopee,,,,,,,nenhum anuncio encontrado na busca
+2026-12-20 21:13,Amazon,Preta,349.99,,,nao verificada,https://www.amazon.com.br/JBL-altifalante-Bluetooth-resistente-reprodu%C3%A7%C3%A3o/dp/B0CX94G62T,preco do resumo da busca (resumo cita 1 em estoque); pagina retornou 503
+2026-12-20 21:13,Casas Bahia,Preta,331.55,Pix 5% desc. (cheio 349.00),,nao verificada,https://www.casasbahia.com.br/p/55067353,preco do resumo da busca; pagina retornou 403
+2026-12-20 21:13,Casas Bahia,Azul,314.10,Pix (cheio 349.00),,nao verificada,,preco do resumo da busca sem link do anuncio
+2026-12-20 21:13,Mercado Livre,Preta,345.00,Pix 10% desc.,,nao verificada,https://lista.mercadolivre.com.br/jbl-clip-5,preco do resumo da busca (pagina de listagem); pagina retornou 403
+2026-12-20 21:13,Mercado Livre,Preta,359.90,frete gratis,,nao verificada,https://www.mercadolivre.com.br/alto-falante-jbl-audio-jbl-clip-5-clip-5-com-bluetooth-waterproof-preto/p/MLB44465821,preco do resumo da busca; pagina retornou 403
+2026-12-20 21:13,Magazine Luiza,Camuflada,377.10,Pix (cheio 419.00),,nao verificada,https://www.magazineluiza.com.br/caixa-de-som-bluetooth-portatil-jbl-clip-5-camuflada/p/hc99kbahbc/ea/cxsm/,preco do resumo da busca
+2026-12-20 21:13,Shopee,,,,,,,nenhum anuncio encontrado na busca

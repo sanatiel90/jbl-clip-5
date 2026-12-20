@@ -1,7 +1,8 @@
-data_hora_utc,loja,preco_brl,condicao,fonte,observacao
-2026-12-20 20:50,Extra (vendido por Gazin),349.90,parcelado 6x sem juros,https://www.extra.com.br/caixa-de-som-portatil-jbl-clip5-7w-bluetooth-com-bateria-recarregavel/p/1576152853,<=360 (via busca; pagina nao verificada)
-2026-12-20 20:50,Netshoes (cupom JBL25),282.82,Pix com cupom,https://canaltech.com.br/caixa-de-som/jbl-por-r-282-cupom-da-netshoes-derruba-preco-de-caixa-portatil,<=360 (materia sem data; confirmar cupom)
-2026-12-20 20:50,Escorrega o Preco (vendido por JBL),356.00,,https://escorregaopreco.com.br/ofertas/jbl/9959779,<=360
-2026-12-20 20:50,KaBum (preta),369.90,Pix 10% desc.,https://www.kabum.com.br/produto/587797/caixa-de-som-portatil-jbl-clip5-bluetooth-ip67-preto-jblclip5,
-2026-12-20 20:50,Casas Bahia / Fast Shop (vendido por JBL),377.10,Pix 10% desc.,https://www.casasbahia.com.br/caixa-de-som-bluetooth-portatil-jbl-clip-5-roxa/p/1570830647,
-2026-12-20 20:50,Casas Bahia (Bentim),498.99,12x,https://www.casasbahia.com.br/alto-falante-jbl-clip-5-bluetooth-waterproof-preto-bivolt/p/1571129154,
+data_hora_utc,loja,cor,preco_brl,condicao,vendedor,disponibilidade,link,observacao
+2026-12-20 21:10,Amazon,Vermelha,315.40,Pix/NuPay,,nao verificada,https://www.amazon.com.br/JBL-altifalante-Bluetooth-resistente-reprodu%C3%A7%C3%A3o/dp/B0CX9541VH,preco do resumo da busca; site bloqueado na rede da sessao
+2026-12-20 21:10,Amazon,Preta,332.80,a vista,,nao verificada,https://www.amazon.com.br/JBL-altifalante-Bluetooth-resistente-reprodu%C3%A7%C3%A3o/dp/B0CX94G62T,preco do resumo da busca; site bloqueado na rede da sessao
+2026-12-20 21:10,Amazon,Azul,379.90,,,nao verificada,https://www.amazon.com.br/JBL-altifalante-Bluetooth-resistente-reprodu%C3%A7%C3%A3o/dp/B0CX93RKQX,preco do resumo da busca; site bloqueado na rede da sessao
+2026-12-20 21:10,Casas Bahia,Preta,331.55,Pix 5% desc.,,nao verificada,https://www.casasbahia.com.br/p/55067353,preco do resumo da busca; site bloqueado na rede da sessao
+2026-12-20 21:10,Mercado Livre,Preta,345.00,12x de 33.75,,nao verificada,https://lista.mercadolivre.com.br/jbl-clip-5,preco do resumo da busca (pagina de listagem); site bloqueado na rede da sessao
+2026-12-20 21:10,Magazine Luiza,Camuflada,377.10,Pix,,nao verificada,https://www.magazineluiza.com.br/caixa-de-som-bluetooth-portatil-jbl-clip-5-camuflada/p/hc99kbahbc/ea/cxsm/,preco do resumo da busca; site bloqueado na rede da sessao
+2026-12-20 21:10,Shopee,,,,,,,nenhum anuncio encontrado na busca
